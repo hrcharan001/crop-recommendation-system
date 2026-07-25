@@ -162,7 +162,7 @@ The application will open automatically in your browser.
 
 ## 📷 Application Preview
 
-<img src="images/app_screenshot.png" width="900">
+<img src="https://github.com/hrcharan001/crop-recommendation-system/blob/main/Screenshot%202026-07-25%20211538.png" width="900">
 
 ---
 
@@ -176,19 +176,3 @@ The application will open automatically in your browser.
 - Mobile Application Deployment
 
 ---
-
-## 👨‍💻 Author
-
-**Hari Charan K**
-
-Data Science & Machine Learning Enthusiast
-
-GitHub: https://github.com/yourusername
-
-LinkedIn: https://linkedin.com/in/yourprofile
-
----
-
-## 📄 License
-
-This project is developed for educational and assessment purposes.
