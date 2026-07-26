@@ -20,19 +20,6 @@ The trained model predicts the most suitable crop with an accuracy of **99.70%**
 
 ---
 
-## 🚀 Features
-
-- Data Cleaning & Preprocessing
-- Exploratory Data Analysis (EDA)
-- Machine Learning Model Training
-- Random Forest Classification
-- Model Accuracy Evaluation
-- Model Serialization using Joblib
-- Interactive Streamlit Web Application
-- Real-time Crop Prediction
-
----
-
 ## 🛠️ Tech Stack
 
 - Python
@@ -90,16 +77,6 @@ The dataset contains soil nutrient values and environmental conditions.
 
 - Random Forest Classifier
 
-### Why Random Forest?
-
-- High Accuracy
-- Handles Non-linear Data
-- Robust to Noise
-- Prevents Overfitting
-- Fast Prediction
-
----
-
 ## 📈 Model Performance
 
 | Metric | Value |
@@ -130,49 +107,3 @@ After clicking the **Recommend Crop** button, the system predicts the most suita
 
 ---
 
-## ▶️ Installation
-
-Clone the repository
-
-```bash
-git clone https://github.com/yourusername/Crop-Recommendation-System.git
-```
-
-Move into the project folder
-
-```bash
-cd Crop-Recommendation-System
-```
-
-Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-Run the Streamlit application
-
-```bash
-streamlit run app.py
-```
-
-The application will open automatically in your browser.
-
----
-
-## 📷 Application Preview
-
-<img src="https://github.com/hrcharan001/crop-recommendation-system/blob/main/Screenshot%202026-07-25%20211538.png" width="900">
-
----
-
-## 🎯 Future Enhancements
-
-- Weather API Integration
-- Fertilizer Recommendation
-- Soil Health Analysis
-- Crop Yield Prediction
-- Disease Detection
-- Mobile Application Deployment
-
----
